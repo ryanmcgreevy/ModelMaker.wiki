@@ -1,8 +1,8 @@
 To obtain ModelMaker using git, type the following command in a terminal:  
 
-  ## SSH:  
+  ### SSH:  
     ``git clone git@github.com:ryanmcgreevy/ModelMaker.git``    
-  ## HTTPS:  
+  ### HTTPS:  
     ``git clone https://github.com/ryanmcgreevy/ModelMaker.git``  
 
 or download the [zip file](https://github.com/ryanmcgreevy/ModelMaker/archive/master.zip) and extract it.
