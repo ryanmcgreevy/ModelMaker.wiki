@@ -40,6 +40,6 @@ of the MPI binaries (usually mpi.\* where \* is the rest of the specific platfor
 like ``macosclangrelease`` or ``linuxgccrelease``) and set the ``-np`` option in the ModelMaker commands
 to specify the number of processors to use.
 
-In VMD's TkConsole, type `modelmaker` to see a list of commands. You can also
+In VMD's TkConsole, type `modelmaker` to see a list of [commands](ModelMaker-Commands/). You can also
 type `modelmaker command` where 'command' is one of the available ModelMaker commands
 to see more information about it. 
