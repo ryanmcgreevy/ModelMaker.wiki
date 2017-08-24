@@ -3,8 +3,8 @@ type `modelmaker command` where 'command' is one of the available ModelMaker com
 to see more information about it.
 
 Usage: modelmaker <command> [args...]
-Commands:
-  [gapfind](/gapfind))               -- find gaps in structure
+Commands: 
+  [gapfind](gapfind)               -- find gaps in structure 
   full\_length\_model     -- generate a complete template model
   abinitio              -- run Rosetta abinitio structure prediction
   insertion             -- run Rosetta structure prediction for insertion folding
