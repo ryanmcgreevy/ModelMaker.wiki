@@ -1,3 +1,4 @@
+[Installation](install)
 [ModelMaker Commands](ModelMaker-Commands/)  
   * [abinitio](abinitio/)
   * [gapfind](gapfind)              
