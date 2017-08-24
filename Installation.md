@@ -24,7 +24,7 @@ you wish to use, but will be set by default depending on your platform. (e.g., o
 this environment variable will usually be 
 ``static.macosclangrelease``)
 
-##MPI  
+## MPI  
 If you want to use the parallel MPI version of Rosetta, you must compile the MPI binaries with
 the following command:
 
