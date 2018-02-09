@@ -1,9 +1,9 @@
-Usage: modelmaker abinitio -model \<full length template pdb\> -fragfiles \<list of fragment files\>  
-    -sel \<list of atomselection texts with selections to fold> -anchor \<atomselection text for anchor residue for coordinate restraints\>  
+Usage: modelmaker abinitio -model <full length template pdb> -fragfiles <list of fragment files>  
+    -sel <list of atomselection texts with selections to fold> -anchor <atomselection text for anchor residue for coordinate restraints>  
      ?options?  
 Options: 
-    -jobname    \<name prefix for job\> (default: taken from -model)  
-    -workdir    \<working/project directory for job\> (default: $DefaultWorkDir)  
+    -jobname    <name prefix for job> (default: taken from -model)  
+    -workdir    <working/project directory for job> (default: $DefaultWorkDir)  
     -nstruct    <number of structures to predict> (default: $DefaultNStruct)   
     -testrun    <test run flag (0 or 1)> (default: $DefaultTestRun)   
     -np         <Number of processors to use. MPI version only>   

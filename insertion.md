@@ -2,7 +2,7 @@ Usage: modelmaker insertion -model <full length template pdb> -fragfiles <list o
     -sel <list of atomselection texts with selections to fold> -fasta <fasta file>  
      ?options?  
 Options:  
-``-jobname    <name prefix for job> (default: taken from -model)  
+  -jobname    <name prefix for job> (default: taken from -model)  
   -nstruct    <number of structures to predict> (default: $DefaultNStruct)  
   -workdir    <working/project directory for job> (default: $DefaultWorkDir)  
   -np         <Number of processors to use. MPI version only>
