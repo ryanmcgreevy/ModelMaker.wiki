@@ -1,3 +1,8 @@
+Usage: modelmaker full\_length\_model -template <template pdb> -fragfiles <list of fragment files>
+    -fasta <fasta file> ?options?
+Options:
+-resstart <id of first residue> (default: $DefaultResStart)>
+
 An example of how to obtain full length models with ModelMaker from the [tutorial](http://www.ks.uiuc.edu/Research/ModelMaker/) is below:
 
 ```

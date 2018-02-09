@@ -1,7 +1,18 @@
-
-Refining a model with Rosetta and then running an MDFF refinement of the best structure from the [tutorial](http://www.ks.uiuc.edu/Training/Tutorials/science/rosetta-mdff/rosetta-mdff-tutorial-html/node6.html):
- 
- ```
- modelmaker refine -model rpn11_yeast.pdb -anchor "resid 23"  -sel {{resid 212 to 228} {resid 296 to 306}} -density rpn11_model_5_2594_density.mrc -res 7.7 -nstruct 4 -jobname rpn11_refine -np 4
- modelmaker mdff -pdb rpn11_yeast.pdb -density rpn11_model_5_2594_density.mrc -res 7.7 -namdargs "+p16" -jobname rpn11_refine
- ```
+Usage: mdodelmaker mdff -pdb <input pdb file> -density <input density file> \
+    -res <resolution of density in Angstroms> ?options?
+Options:
+  -workdir    <working/project directory for job> (default: $DefaultMDFFWorkDir)
+  -jobname    <name prefix for job> (default: taken from -model)
+  -fixed      <atomselect text for fixed atoms> (default: $DefaultFixed)
+  -gscale     <grid scaling factor for fitting forces> (default: $DefaultGScale)
+  -minsteps   <number of minimization steps> (default: $DefaultMinSteps)
+  -numsteps   <number of simulation steps> (default: $DefaultNumSteps)
+  -chseg      <file containing lines of desired 'name' 'chain' 'segname'> (Default: from input pdb)
+  -topfiles   <list of topology files to use>(Default: $DefaultTopFiles)
+  -parfiles   <list of parameter files to use>(Default: $DefaultParFiles)
+  -dcdfreq    <frequencey of dcd output>(Default: $DefaultDCDFreq)
+  -namdargs   <arguments to pass to namd> (default: none)
+  -ss         <secondary structure restraint file> (default: auto-generated)
+  -cis        <cispeptide restraint file> (default: auto-generated)
+  -chir       <chirality restraint file> (default: auto-generated)
+  -extrab     <list of additional extrabonds files> (default: none)
