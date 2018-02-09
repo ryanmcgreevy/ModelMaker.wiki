@@ -5,7 +5,7 @@ to see more information about it.
 Usage: modelmaker <command> [args...]  
 Commands:   
   [gapfind](gapfind)               -- find gaps in structure   
-  [full\_length\_model](full-length-model)     -- generate a complete template model  
+  [full\_length\_model](full_length_model)     -- generate a complete template model  
   [abinitio](abinitio)              -- run Rosetta abinitio structure prediction  
   [insertion](insertion)             -- run Rosetta structure prediction for insertion folding  
   [analyze](analyze)               -- analyze results of Rosetta abinitio structure prediction  
@@ -16,5 +16,5 @@ Commands:
   [mdff](mdff)                  -- run an MDFF simulation" 
   [cccolor](cccolor)               -- calculate local cross correlations"
   [ssanalysis](ssanalysis)            -- analyze the secondary structure of the generated structures" 
-  [get\_empty\_density](get-empty-density)     -- find the unassigned empty density around a structure" 
+  [get\_empty\_density](get_empty_density)     -- find the unassigned empty density around a structure" 
   [model](model)                 -- generate a homology model with MODELLER" 
