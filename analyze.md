@@ -1,12 +1,12 @@
-Usage: modelmaker analyze -model <full length template pdb>  -nstruct <number of structures to analyze>  
-    -comps <list of analysis tasks> ?options?  
+Usage: modelmaker analyze -model \<full length template pdb\>  -nstruct \<number of structures to analyze\>  
+    -comps \<list of analysis tasks\> ?options?  
 Options:  
-  -jobname    <name prefix for job> (default: taken from -model)  
-  -bestN      <best N structures to analyze> (default: same as -nstruct)  
-  -align\_template      <selection text of template PDB for alignment> (default: $DefaultAlignTemplate)  
-  -align\_rosetta       <selection text of predicted models for alignment> (default: taken from -align\_template)  
-  -insertion   <analyzing output from insertion? 'yes' or 'no'> (default: $DefaultInsertion)  
-  -cluster    <clustering mode to use. 0 for Rosetta, 1 for Python> (default: $DefaultCluster)  
+  -jobname    \<name prefix for job\> (default: taken from -model)  
+  -bestN      \<best N structures to analyze\> (default: same as -nstruct)  
+  -align\_template      \<selection text of template PDB for alignment\> (default: $DefaultAlignTemplate)  
+  -align\_rosetta       \<selection text of predicted models for alignment\> (default: taken from -align\_template)  
+  -insertion   \<analyzing output from insertion? 'yes' or 'no'\> (default: $DefaultInsertion)  
+  -cluster    \<clustering mode to use. 0 for Rosetta, 1 for Python\> (default: $DefaultCluster)  
 
 An example of how to use ModelMaker to analyze a folded
 protein termini from the [tutorial](http://www.ks.uiuc.edu/Research/ModelMaker/):
