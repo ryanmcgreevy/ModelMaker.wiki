@@ -13,7 +13,7 @@ Commands:
   [pdb2seq](pdb2seq)               -- get the single-letter amino acid sequence  
   [seqsub](seqsub)                -- extract subrange of fasta sequence   
   [makepsf](makepsf)               -- make a .psf file from a pdb  
-  [mdff](mdff)                  -- run an MDFF simulation 
+  [mdff](mdff)                  -- run an MDFF simulation  
   [cccolor](cccolor)               -- calculate local cross correlations 
   [ssanalysis](ssanalysis)            -- analyze the secondary structure of the generated structures 
   [get\_empty\_density](get_empty_density)     -- find the unassigned empty density around a structure 
