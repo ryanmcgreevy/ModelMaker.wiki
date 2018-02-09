@@ -1,4 +1,4 @@
-Usage: mdodelmaker gapfind ?options?  
+Usage: modelmaker gapfind ?options?  
 Options:  
   -i \<input pdb\>  
   -sel \<atom selection text\> (default: $defaultGapfindSel)  
